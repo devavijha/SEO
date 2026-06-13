@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SEO & Web Performance Optimizer",
+  "version": "1.0.0",
+  "description": "Analyze heading hierarchies, metadata, and DOM performance metrics.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.ts"],
+      "run_at": "document_end"
+    }
+  ]
+}
